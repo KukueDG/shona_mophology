@@ -1,0 +1,5 @@
+streamlit
+tensorflow
+numpy
+pickle-mixin
+mysql-connector-python
